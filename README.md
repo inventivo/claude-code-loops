@@ -1,5 +1,7 @@
 # 5 Claude-Code-Loops zum Nachbauen
 
+> **Neu (Dezember 2026): Loop Engineering.** Die 5 Bausteine eines guten Loops an Alltagsbeispielen (Angebot, Shop-Text, Recherche, Kundenliste, Website-Schild) liegen im Ordner [`loop-engineering/`](loop-engineering/), mit den exakt getesteten Aufträgen.
+
 Begleitmaterial zum YouTube-Video „5 Claude-Code-Loops, die du sofort nachbauen kannst“ von Nils Harder.
 Alle Befehle unten sind genau so getestet (Claude Code 2.1.336, Modell Haiku, macOS, Dezember 2026).
 

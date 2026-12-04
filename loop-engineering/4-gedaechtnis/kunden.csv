@@ -1,0 +1,40 @@
+kundennr,name,firma,email,plz,ort,telefon
+K1018,Simon Schulte,Feinkost Möller,simon.schulte@example.com,44135,Dortmund,0221 4710 117
+K1010,Jonas Kemper,Kantine Nord,jonas.kemper@example.com,,Essen,0221 4710 109
+K2003,Greta Hollmann,Praxis am Ring,GRETA.HOLLMANN@EXAMPLE.COM,48143,Münster,
+K1004,David Engel,Büro Kreativwerk,david.engel@example.com,40213,Düsseldorf,0221 4710 103
+K1019,Tina Terhorst,,tina.terhorst@example.com,40213,Düsseldorf,0221 4710 118
+K2001,Ben Brinkmann,Bäckerei Sonnenkorn,BEN.BRINKMANN@EXAMPLE.COM,48143,Münster,
+K2004,Lukas Meier,Bäckerei Sonnenkorn,lukas.meier@example.com,48143,MÜNSTER,0221 4710 111
+K1024,Zoe Achterkamp,Büro Kreativwerk,zoe.achterkamp@example.com,40213,Düsseldorf,0221 4710 123
+K1022,Willi Wessels,Bäckerei Sonnenkorn,,48143,Münster,0221 4710 121
+K1029,Rolf Feldkamp,,rolf.feldkamp@example.com,40213,Düsseldorf,0221 4710 128
+K1013,Mia Nolte,Hotel Lindenhof,mia.nolte@example.com,44135,Dortmund,0221 4710 112
+K1023,Yara Zurmühlen,Hotel Lindenhof,yara.zurmuehlen@example.com,44135,Dortmund,0221 4710 122
+K1025,Malte Brüggemann,,malte.brueggemann@example.com,45127,Essen,0221 4710 124
+K1015,Olga Pieper,,olga.pieper@example.com,45127,Essen,0221 4710 114
+K1007,Greta Hollmann,Praxis am Ring,greta.hollmann@example.com,48143,Münster,0221 4710 106
+K1020,Uwe Uhlenbrock,Kantine Nord,uwe.uhlenbrock@example.com,45127,Essen,0221 4710 119
+K1005,Eva Fuchs,,,45127,Essen,0221 4710 104
+K2002,David Engel,, david.engel@example.com ,40213,Düsseldorf,0221 4710 103
+K2007,Malte Brüggemann,, malte.brueggemann@example.com ,45127,Essen,0221 4710 124
+K1012,Lukas Meier,Bäckerei Sonnenkorn,lukas.meier@example.com,48143,Münster,0221 4710 111
+K1008,Hannes Imhoff,Feinkost Möller,hannes.imhoff@example.com,44135,Dortmund,0221 4710 107
+K2006,Tina Terhorst,,TINA.TERHORST@EXAMPLE.COM,40213,Düsseldorf,
+K1011,Klara Lohmann,Café am Markt,klara.lohmann@example.com,50667,Köln,0221 4710 110
+K1016,,,paul.quante@example.com,50667,Köln,0221 4710 115
+K1017,Rita Rademacher,Praxis am Ring,rita.rademacher@example.com,48143,Münster,0221 4710 116
+K1002,Ben Brinkmann,Bäckerei Sonnenkorn,ben.brinkmann@example.com,48143,Münster,0221 4710 101
+K1006,Felix Gerdes,,felix.gerdes@example.com,50667,Köln,0221 4710 105
+K1026,Nina Clasen,,nina.clasen@example.com,50667,Köln,0221 4710 125
+K1021,Vera Vogt,Café am Markt,vera.vogt@example.com,50667,Köln,0221 4710 120
+K1009,Ida Jansen,,ida.jansen@example.com,40213,Düsseldorf,0221 4710 108
+K1027,Ole Dreier,Praxis am Ring,ole.dreier@example.com,48143,Münster,0221 4710 126
+K1032,Ute Isfort,Bäckerei Sonnenkorn,ute.isfort@example.com,48143,Münster,0221 4710 131
+K1030,Sina Grothues,Kantine Nord,sina.grothues@example.com,45127,Essen,0221 4710 129
+K1014,Noah Ostendorf,Büro Kreativwerk,noah.ostendorf@example.com,40213,Düsseldorf,0221 4710 113
+K1001,Anna Albers,Café am Markt,anna.albers@example.com,50667,Köln,0221 4710 100
+K1031,Till Heitkamp,Café am Markt,till.heitkamp@example.com,50667,Köln,0221 4710 130
+K1028,Pia Eilers,Feinkost Möller,pia.eilers@example.com,,Dortmund,0221 4710 127
+K1003,Clara Decker,Hotel Lindenhof,clara.decker@example.com,44135,Dortmund,0221 4710 102
+K2005,N. Ostendorf,Büro Kreativwerk,noah.ostendorf@example.com,40213,Düsseldorf,
