@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>claude-notizen</string>
+  <key>WorkingDirectory</key>
+  <string>PROJEKTORDNER</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>PFAD-ZU-CLAUDE</string>
+    <string>-p</string>
+    <string>Lies preis.js und schreib in NOTIZEN.md drei Verbesserungsvorschläge. Führe keine Befehle aus.</string>
+    <string>--model</string>
+    <string>haiku</string>
+    <string>--max-turns</string>
+    <string>8</string>
+    <string>--max-budget-usd</string>
+    <string>0.50</string>
+    <string>--permission-mode</string>
+    <string>acceptEdits</string>
+  </array>
+  <key>StandardOutPath</key>
+  <string>PROJEKTORDNER/claude-zeitplan.log</string>
+  <key>StandardErrorPath</key>
+  <string>PROJEKTORDNER/claude-zeitplan.log</string>
+  <key>StartCalendarInterval</key>
+  <dict>
+    <key>Hour</key>
+    <integer>7</integer>
+    <key>Minute</key>
+    <integer>0</integer>
+  </dict>
+</dict>
+</plist>

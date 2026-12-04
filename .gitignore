@@ -1,0 +1,4 @@
+node_modules/
+NOTIZEN.md
+claude-zeitplan.log
+.claude/settings.local.json
